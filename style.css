@@ -1,0 +1,115 @@
+/* خلفية متدرجة */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #2b5876, #4e4376);
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* الحاوية */
+.calculator {
+  width: 95%;
+  max-width: 420px;
+  background: rgba(255,255,255,0.12);
+  padding: 25px;
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+  color: white;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* حركة الظهور */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+/* عنوان */
+.calculator h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+/* صندوق الإدخال */
+.input {
+  width: 100%;
+  padding: 15px;
+  border-radius: 14px;
+  border: none;
+  outline: none;
+  font-size: 20px;
+  background: rgba(255,255,255,0.20);
+  color: #fff;
+  text-align: center;
+  margin-bottom: 20px;
+  backdrop-filter: blur(5px);
+}
+
+/* شبكة الأزرار */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+/* تصميم الأزرار */
+button {
+  padding: 16px;
+  border: none;
+  background: rgba(255,255,255,0.25);
+  border-radius: 14px;
+  font-size: 18px;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+  backdrop-filter: blur(5px);
+  font-weight: bold;
+}
+
+button:hover {
+  background: rgba(255,255,255,0.4);
+  transform: scale(1.05);
+}
+
+/* زر الحساب */
+.equal {
+  background: #00c6ff;
+}
+
+.equal:hover {
+  background: #009bd1;
+}
+
+/* النتيجة */
+.result {
+  margin-top: 20px;
+  padding: 15px;
+  background: rgba(255,255,255,0.25);
+  border-radius: 14px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* متجاوب */
+@media (max-width: 480px) {
+  .calculator {
+    padding: 20px;
+  }
+
+  button {
+    padding: 14px;
+    font-size: 16px;
+  }
+
+  .input {
+    font-size: 18px;
+  }
+}

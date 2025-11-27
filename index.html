@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حاسبة المعادلات الاحترافية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="calculator">
+    <h2>حاسبة المعادلات الاحترافية</h2>
+
+    <input type="text" id="screen" class="input" placeholder="اكتب معادلة أو استخدم الأزرار">
+
+    <div class="buttons">
+
+      <!-- أرقام -->
+      <button onclick="press('7')">7</button>
+      <button onclick="press('8')">8</button>
+      <button onclick="press('9')">9</button>
+      <button onclick="press('/')">÷</button>
+
+      <button onclick="press('4')">4</button>
+      <button onclick="press('5')">5</button>
+      <button onclick="press('6')">6</button>
+      <button onclick="press('*')">×</button>
+
+      <button onclick="press('1')">1</button>
+      <button onclick="press('2')">2</button>
+      <button onclick="press('3')">3</button>
+      <button onclick="press('-')">−</button>
+
+      <button onclick="press('0')">0</button>
+      <button onclick="press('.')">.</button>
+      <button onclick="press('+')">+</button>
+      <button onclick="calculate()" class="equal">=</button>
+
+      <!-- دوال رياضية -->
+      <button onclick="press('sin(')">sin</button>
+      <button onclick="press('cos(')">cos</button>
+      <button onclick="press('tan(')">tan</button>
+      <button onclick="press('sqrt(')">√</button>
+
+      <button onclick="press('^')">^</button>
+      <button onclick="press('pi')">π</button>
+      <button onclick="press('e')">e</button>
+      <button onclick="clearScreen()">C</button>
+
+    </div>
+
+    <div id="result" class="result">النتيجة ستظهر هنا</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
